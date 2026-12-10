@@ -1,0 +1,13 @@
+.normal {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.destacado {
+    background-color: blue;
+    padding: 20px;
+    font-family: monospace;
+}
+
+p {
+    text-align: center;
+}
